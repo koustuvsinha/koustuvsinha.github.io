@@ -14,6 +14,7 @@ I am also involved in improving and enabling reproducibile research in Machine L
 
 ## Featured Publications
 
+- [Beyond Language Modeling: An Exploration of Multimodal Pretraining](https://arxiv.org/abs/2603.03276); _Shengbang Tong, David Fan, John Nguyen, Ellis Brown, Gaoyue Zhou, Shengyi Qian, Boyang Zheng, Théophane Vallaeys, Junlin Han, Rob Fergus, Naila Murray, Marjan Ghazvininejad, Mike Lewis, Nicolas Ballas, Amir Bar, Michael Rabbat, Jakob Verbeek, Luke Zettlemoyer, Yann LeCun, Saining Xie, **Koustuv Sinha**_
 - [V-JEPA 2](https://arxiv.org/abs/2506.09985): Self-Supervised Video Models Enable Understanding, Prediction and Planning; _Mido Assran*, Adrien Bardes*, David Fan*, Quentin Garrido*, Russell Howes*, Mojtaba, Komeili*, Matthew Muckley*, Ammar Rizvi*, Claire Roberts\*, **Koustuv Sinha\***, Artem Zholus*, Sergio Arnaud*, Abha Gejji*, Ada Martin*, Francois Robert Hogan*, Daniel Dugas*, Piotr Bojanowski, Vasil Khalidov, Patrick Labatut, Francisco Massa, Marc Szafraniec, Kapil Krishnakumar, Yong Li, Xiaodong Ma, Sarath Chandar, Franziska Meier*, Yann LeCun*, Michael Rabbat*, Nicolas Ballas*_; [Huggingface](https://huggingface.co/collections/facebook/v-jepa-2-6841bad8413014e185b497a6) | [Code](https://github.com/facebookresearch/vjepa2) | [Blog](https://ai.meta.com/blog/v-jepa-2-world-model-benchmarks/)
 - [Scaling Language-Free Visual Representation Learning](https://arxiv.org/abs/2504.01017); _David Fan*, Shengbang Tong*, Jiachen Zhu, **Koustuv Sinha**, Zhuang Liu, Xinlei Chen, Michael Rabbat, Nicolas Ballas, Yann LeCun, Amir Bar, Saining Xie_; [Huggingface](https://huggingface.co/collections/facebook/web-ssl-68094132c15fbd7808d1e9bb) | [Code](https://github.com/facebookresearch/webssl) | [Project Page](https://davidfan.io/webssl/)
 - [MetaMorph](https://arxiv.org/abs/2412.14164): Multimodal Understanding and Generation via Instruction Tuning; _Shengbang Tong*, David Fan*, Jiachen Zhu, Yunyang Xiong, Xinlei Chen, **Koustuv Sinha**, Michael Rabbat, Yann LeCun, Saining Xie, Zhuang Liu_
@@ -107,4 +108,5 @@ Best place to reach out to me is through email. I'm on social media platforms bu
 <!-- $${\sqrt {n}}\left(\left({\frac {1}{n}}\sum _{i=1}^{n}X_{i}\right)-\mu \right)\ {\xrightarrow {d}}\ N\left(0,\sigma ^{2}\right)$$ -->
 <!---->
 <!-- All pages not under the root directory of the website are listed below. You can also visit the list page of a single section, e.g., [posts](/post/), or [notes](/note/). See the [About](/about/) page for the usage of this theme. -->
+
 
