@@ -30,6 +30,8 @@ For a full and up to date list of my publications please visit my [Google Schola
 
 I'm fortunate to be supervising / have supervised exceptionally strong interns, and always looking to support more students!
 
+- [Hanan Gani](https://hananshafi.github.io/), Research Intern @ FAIR, Meta AI 2026
+- [Daniel Palenicek](https://danielpalenicek.github.io/), Research Intern @ FAIR, Meta AI 2026
 - [Peter Tong](https://tsb0601.github.io/petertongsb/), Research Intern @ FAIR, Meta AI 2025-26; Peter also worked with me before, co-supervised with [Mike Rabbat](https://ai.meta.com/people/1148536089838617/michael-rabbat/) and [Zhuang Liu](https://liuzhuang13.github.io/) as a Research Intern @ Meta AI, 2024
 - [Weijia Shi](https://weijiashi.notion.site/), Research Intern, FAIR, Meta AI 2025
 - [Jiachen Zhu](https://jiachenzhu.github.io/), Visiting Researcher, FAIR, Meta AI 2025
@@ -105,3 +107,4 @@ Best place to reach out to me is through email. I'm on social media platforms bu
 <!-- $${\sqrt {n}}\left(\left({\frac {1}{n}}\sum _{i=1}^{n}X_{i}\right)-\mu \right)\ {\xrightarrow {d}}\ N\left(0,\sigma ^{2}\right)$$ -->
 <!---->
 <!-- All pages not under the root directory of the website are listed below. You can also visit the list page of a single section, e.g., [posts](/post/), or [notes](/note/). See the [About](/about/) page for the usage of this theme. -->
+
